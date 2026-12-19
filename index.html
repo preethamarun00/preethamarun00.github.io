@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b14">
+  <meta name="description" content="RIFTWAVE STUDIOS — an independent game development studio building bold, player-first worlds from Warangal, India.">
+  <title>RIFTWAVE STUDIOS — Play Beyond Limits</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Riftwave Studios home">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>RIFTWAVE<span class="brand-sub">STUDIOS</span></span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+    <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+      <a href="#games">Games</a><a href="#studio">Studio</a><a href="#services">What we do</a><a href="#team">Team</a><a href="#contact" class="nav-cta">Let's talk <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-grid"></div><div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="live-dot"></span> INDEPENDENT GAME STUDIO · INDIA</p>
+        <h1>PLAY<br><span class="outline-word">BEYOND</span><br>LIMITS<span class="accent">.</span></h1>
+        <p class="hero-copy">We turn wild ideas into unforgettable play. Original worlds, clever mechanics and experiences made for the next generation of players.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#games">Explore our universe <span>↗</span></a><a class="text-link" href="#studio">Meet the studio <span>↓</span></a></div>
+        <div class="hero-meta"><span>BASED IN WARANGAL, INDIA</span><span>BUILT FOR PLAYERS, BY PLAYERS</span></div>
+      </div>
+      <div class="hero-art" aria-label="Abstract neon game-inspired artwork">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+        <div class="core"><div class="core-inner">RW<span>✦</span></div></div>
+        <div class="float-tag tag-top">PLAYER<br>FIRST</div><div class="float-tag tag-bottom">LEVEL UP<br>EVERY DAY</div>
+        <div class="crosshair">+</div><div class="side-code">RW / 001 — CREATE THE UNEXPECTED</div>
+      </div>
+      <a class="scroll-cue" href="#games"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="ticker" aria-label="Studio values"><div class="ticker-track"><span>MAKE IT PLAYABLE</span><b>✳</b><span>MAKE IT MEMORABLE</span><b>✳</b><span>MAKE IT YOURS</span><b>✳</b><span>MAKE IT PLAYABLE</span><b>✳</b><span>MAKE IT MEMORABLE</span><b>✳</b></div></section>
+
+    <section class="section games-section" id="games">
+      <div class="section-head"><div><p class="eyebrow">01 / THE PLAYGROUND</p><h2>GAMES IN<br><span class="muted">THE MAKING.</span></h2></div><p class="section-intro">Big ideas start small. Here's a look at the worlds we're shaping. Project names and status can be updated as development moves forward.</p></div>
+      <div class="game-grid">
+        <article class="game-card game-card-feature">
+          <div class="game-art art-neon"><div class="art-sun"></div><div class="art-city"></div><span class="art-label">01 / ARCADE</span><span class="art-word">NEON<br>DRIFT</span><span class="art-bottom">CHASE THE AFTERGLOW</span></div>
+          <div class="game-info"><div><p class="game-type">ARCADE · MOBILE</p><h3>Neon Drift</h3><p>A high-energy concept about speed, timing and surviving the glowing grid.</p></div><span class="status-pill">CONCEPT</span></div>
+        </article>
+        <article class="game-card">
+          <div class="game-art art-myth"><div class="myth-moon"></div><div class="myth-shape"></div><span class="art-label">02 / ADVENTURE</span><span class="art-word">ECHOES<br>OF ORA</span><span class="art-bottom">A WORLD REMEMBERS</span></div>
+          <div class="game-info"><div><p class="game-type">ADVENTURE · MOBILE</p><h3>Echoes of Ora</h3><p>Explore a mysterious world where every discovery changes the story.</p></div><span class="status-pill">IN DESIGN</span></div>
+        </article>
+        <article class="game-card">
+          <div class="game-art art-pixel"><div class="pixel-sun"></div><div class="pixel-platform p1"></div><div class="pixel-platform p2"></div><div class="pixel-platform p3"></div><span class="art-label">03 / EXPERIMENT</span><span class="art-word">BYTE<br>BOUNCE</span><span class="art-bottom">ONE MORE TRY</span></div>
+          <div class="game-info"><div><p class="game-type">CASUAL · PROTOTYPE</p><h3>Byte Bounce</h3><p>A bite-sized skill challenge built around quick runs and satisfying retries.</p></div><span class="status-pill">PROTOTYPE</span></div>
+        </article>
+      </div>
+      <p class="demo-note"><span>✳</span> These are original studio concepts shown for presentation. Replace them with confirmed titles, screenshots and store links before announcing a release.</p>
+    </section>
+
+    <section class="demo-section">
+      <div class="demo-copy"><p class="eyebrow">A LITTLE PLAY BREAK</p><h2>GOT<br>REFLEXES<span class="accent">?</span></h2><p>Try the tiny studio-made challenge. Tap or press Space to jump over the incoming blocks. How long can you last?</p><div class="demo-controls"><span>SPACE / TAP TO JUMP</span><span>✦</span><span>BEAT YOUR BEST</span></div></div>
+      <div class="mini-game">
+        <div class="game-topline"><span>RIFTWAVE // TEST BUILD 001</span><span id="game-state">READY</span></div>
+        <canvas id="runner" width="720" height="300" aria-label="Mini game: jump over obstacles"></canvas>
+        <div class="game-hud"><div>SCORE <strong id="score">0000</strong></div><div>BEST <strong id="best">0000</strong></div><button id="game-start" class="button button-small">Start run ↗</button></div>
+        <p class="game-help" id="game-help">Press Start, then use Space, ↑ or tap the game area to jump.</p>
+      </div>
+    </section>
+
+    <section class="section studio-section" id="studio">
+      <div class="studio-visual"><div class="studio-ring ring-one"></div><div class="studio-ring ring-two"></div><div class="studio-symbol">R<span>✳</span>W</div><div class="studio-stamp">INDEPENDENT<br>BY DESIGN</div></div>
+      <div class="studio-copy"><p class="eyebrow">02 / WHO WE ARE</p><h2>SMALL TEAM.<br><span class="muted">BIG PLAYER</span><br>ENERGY.</h2><p class="large-copy">We're an independent game development studio with one shared obsession: making games people can't wait to play again.</p><p>From the first sketch to the final polish, we bring together creativity, engineering, security-minded thinking and hands-on testing. Our home base is Warangal, Telangana — our playground is everywhere.</p><a class="text-link" href="#team">Get to know the crew <span>↗</span></a></div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="section-head"><div><p class="eyebrow">03 / OUR TOOLKIT</p><h2>IDEA IN.<br><span class="muted">GAME ON.</span></h2></div><p class="section-intro">A collaborative studio setup for taking a game from an early spark to a polished player experience.</p></div>
+      <div class="service-list">
+        <article class="service-item"><span class="service-num">01</span><div><h3>Game development</h3><p>Gameplay systems, prototypes, mechanics and mobile-first development.</p></div><span class="service-arrow">↗</span></article>
+        <article class="service-item"><span class="service-num">02</span><div><h3>Game design & worldbuilding</h3><p>Core loops, level concepts, player journeys, narrative and balancing.</p></div><span class="service-arrow">↗</span></article>
+        <article class="service-item"><span class="service-num">03</span><div><h3>QA & playtesting</h3><p>Functional testing, regression checks, bug reporting and player-focused feedback.</p></div><span class="service-arrow">↗</span></article>
+        <article class="service-item"><span class="service-num">04</span><div><h3>Security-minded engineering</h3><p>Practical security reviews, risk-aware development and safer player experiences.</p></div><span class="service-arrow">↗</span></article>
+        <article class="service-item"><span class="service-num">05</span><div><h3>Co-development</h3><p>Flexible support for studios and teams that need an extra creative or technical boost.</p></div><span class="service-arrow">↗</span></article>
+      </div>
+    </section>
+
+    <section class="section team-section" id="team">
+      <div class="section-head"><div><p class="eyebrow">04 / THE PEOPLE</p><h2>SIX MINDS.<br><span class="muted">ONE PARTY.</span></h2></div><p class="section-intro">A six-founder crew combining development, security, testing and a love of games. Replace the role labels below with your founders' names and real bios.</p></div>
+      <div class="team-grid">
+        <article class="team-card"><div class="avatar avatar-a"><span>01</span><b>✳</b></div><h3>Founder 01</h3><p>Studio & Product Lead</p><small>VISION · ROADMAP · PARTNERSHIPS</small></article>
+        <article class="team-card"><div class="avatar avatar-b"><span>02</span><b>⌘</b></div><h3>Founder 02</h3><p>Game Engineering Lead</p><small>CODE · SYSTEMS · PROTOTYPES</small></article>
+        <article class="team-card"><div class="avatar avatar-c"><span>03</span><b>◈</b></div><h3>Founder 03</h3><p>Gameplay & Design Lead</p><small>MECHANICS · LEVELS · UX</small></article>
+        <article class="team-card"><div class="avatar avatar-d"><span>04</span><b>⌁</b></div><h3>Founder 04</h3><p>QA & Player Experience</p><small>TESTING · FEEDBACK · QUALITY</small></article>
+        <article class="team-card"><div class="avatar avatar-e"><span>05</span><b>⛨</b></div><h3>Founder 05</h3><p>Security & Technology</p><small>SECURITY · INFRA · RISK</small></article>
+        <article class="team-card"><div class="avatar avatar-f"><span>06</span><b>↗</b></div><h3>Founder 06</h3><p>Art, Community & Growth</p><small>VISUALS · COMMUNITY · LAUNCH</small></article>
+      </div>
+    </section>
+
+    <section class="manifesto"><p class="eyebrow">OUR PLAYER PROMISE</p><h2>LESS NOISE.<br>MORE <span>PLAY.</span></h2><p>Curiosity is our power-up. Players are our north star. The next great idea could come from anyone — including you.</p><a href="#contact" class="button button-light">Build something with us <span>↗</span></a><div class="manifesto-star">✳</div></section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-copy"><p class="eyebrow">05 / START A CONVERSATION</p><h2>YOUR NEXT<br><span class="muted">MOVE?</span></h2><p>Have a game idea, want to collaborate, or just want to say GG? Drop us a message.</p><div class="contact-detail"><span>LOCATION</span><strong>Warangal, Telangana, India</strong></div><div class="contact-detail"><span>EMAIL</span><strong><a href="mailto:hello@yourstudio.example">hello@yourstudio.example</a></strong></div><p class="contact-warning">Before launch: replace the sample email with an inbox you own.</p></div>
+      <form class="contact-form" id="contact-form">
+        <label for="name">YOUR NAME</label><input id="name" name="name" autocomplete="name" placeholder="Player name" required>
+        <label for="email">YOUR EMAIL</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+        <label for="topic">WHAT'S THIS ABOUT?</label><select id="topic" name="topic"><option>Game development</option><option>Partnership / collaboration</option><option>Careers</option><option>Press / media</option><option>Just saying hello</option></select>
+        <label for="message">YOUR MESSAGE</label><textarea id="message" name="message" rows="4" placeholder="Tell us what's on your mind..." required></textarea>
+        <button class="button button-primary submit-button" type="submit">Send message <span>↗</span></button>
+        <p class="form-note" id="form-note">This form opens your email app. No message is stored on this website.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#top"><span class="brand-mark"><i></i><i></i><i></i></span><span>RIFTWAVE<span class="brand-sub">STUDIOS</span></span></a><p>INDEPENDENT GAME STUDIO · WARANGAL, INDIA</p><div class="footer-links"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="mailto:hello@yourstudio.example">Email ↗</a></div><small>© <span id="year"></span> RIFTWAVE STUDIOS. MADE TO PLAY.</small></footer>
+</body>
+</html>
