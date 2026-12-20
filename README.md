@@ -1,17 +1,17 @@
-# RIFTWAVE STUDIOS — Website starter
+# CosmicFusion STUDIOS — Website starter
 
-A custom, responsive, multi-page static website for a six-founder independent game studio. It uses HTML, CSS and vanilla JavaScript. No paid framework, database, build step, external font, third-party image or API is required.
+A custom, responsive, multi-page static website for a Five-founder independent game studio. It uses HTML, CSS and vanilla JavaScript. No paid framework, database, build step, external font, third-party image or API is required.
 
 ## Included
 - `index.html` — studio landing page, game concepts, services, team, mini-game and contact section
 - `styles.css` — responsive visual system and mobile navigation
 - `script.js` — navigation, email-app contact form and playable canvas mini-game
 - `privacy.html` and `terms.html` — starter policy pages that must be reviewed and customized
-- `assets/favicon.svg` — custom favicon
+- `assets/CosmicFusion.vsg` — custom CosmicFusion
 
 ## Before launch — customize these items
-1. Confirm your actual studio/company name. “RIFTWAVE STUDIOS” is a temporary creative name in this starter.
-2. Replace every instance of `hello@yourstudio.example` with an email address you control (search all files).
+1. Confirm your actual studio/company name. “CosmicFusion STUDIOS” is a temporary creative name in this starter.
+2. Replace every instance of `cfstudio007@gmail.com` with an email address you control (search all files).
 3. Replace the six “Founder 01” etc. names, roles and bios with the founders' approved public details. Add photos only with consent.
 4. Replace the sample game concepts, statuses and artwork with your actual projects. The three game titles are fictional presentation concepts.
 5. Add official social links, company registration details (if registered), and any real contact/press details.
@@ -29,11 +29,11 @@ Then open `http://localhost:8000`.
 
 ## Free public hosting (GitHub Pages)
 1. Create a free GitHub account at `https://github.com/`.
-2. Create a **public** repository named `riftwave-studios` (or your chosen studio name).
+2. Create a **public** repository named `CosmicFusion-studios` (or your chosen studio name).
 3. Upload the contents of this folder to the repository root. Ensure `index.html` is in the root, not nested inside another folder.
 4. In the repository, open **Settings → Pages**.
 5. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
-6. Wait for the Pages deployment to complete. GitHub will show your public URL, usually `https://YOUR-USERNAME.github.io/riftwave-studios/`.
+6. Wait for the Pages deployment to complete. GitHub will show your public URL, usually `https://Preetham00.github.io/CosmicFusion-studios/`.
 7. Open the URL on a phone and desktop. Recheck all links after deployment.
 
 GitHub Pages is free for eligible public repositories. Availability and product limits are controlled by GitHub and can change. A free subdomain is provided; a custom `.com` domain is normally paid.
